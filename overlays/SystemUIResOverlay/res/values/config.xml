@@ -95,4 +95,7 @@
 
     <!-- Preferred max refresh rate at AOD & Ambient Display, if supported by the display. -->
     <integer name="config_aodMaxRefreshRate">60</integer>
+    <!-- Charging thresholds in microwatts (5W slow, 18W fast for 33W charger) -->
+    <integer name="config_chargingSlowlyThreshold">5000000</integer>
+    <integer name="config_chargingFastThreshold">18000000</integer>
 </resources>
