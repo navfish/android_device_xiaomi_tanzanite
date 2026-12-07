@@ -14,9 +14,9 @@ $(call inherit-product, vendor/lineage/config/common_full_phone.mk)
 # AxionOS stuff
 AXION_CAMERA_REAR_INFO := 108,2
 AXION_CAMERA_FRONT_INFO := 20
-AXION_MAINTAINER := Nav_ish
+AXION_MAINTAINER := Navi
 AXION_PROCESSOR := Helio_G99_Ultra
-TARGET_INCLUDE_AXFX := true
+TARGET_INCLUDE_AXFX := false
 TARGET_ENABLE_BLUR := true
 PERF_ANIM_OVERRIDE := true
 
