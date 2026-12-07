@@ -98,9 +98,12 @@ PRODUCT_PACKAGES += \
     libtinycompress \
     libdynproc
 
+$(call soong_config_set,surfaceflinger,frame_rate_category_high,120)
+$(call soong_config_set,surfaceflinger,frame_rate_category_min,60)
+
 PRODUCT_PACKAGES += \
     MtkInCallService \
-    XiaomiDolby
+    LunarisDolby
 
 # Audio Configuration
 PRODUCT_COPY_FILES += \
