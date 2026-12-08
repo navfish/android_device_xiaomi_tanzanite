@@ -370,6 +370,7 @@ PRODUCT_COPY_FILES += \
 PRODUCT_PACKAGES += \
     ApertureOverlayTanzanite \
     FrameworksResOverlayTanzanite \
+    LineageUpdaterOverlay \
     SettingsResOverlayTanzanite \
     SettingsProviderResOverlayTanzanite \
     SystemUIOverlayTanzanite \
