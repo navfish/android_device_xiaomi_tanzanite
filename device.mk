@@ -379,10 +379,15 @@ PRODUCT_PACKAGES += \
     SystemUIOverlayTanzanite \
     TelephonyOverlayTanzanite \
     TetheringResOverlayTanzanite \
+    UpdaterOverlay \
     WifiResOverlayTanzanite
 
 # Properties
 include $(LOCAL_PATH)/vendor_logtag.mk
+
+
+PRODUCT_COPY_FILES += \
+    $(LOCAL_PATH)/configs/permissions/config-product.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/permissions/updater_overlay.xml
 
 # Sku properties
 PRODUCT_COPY_FILES += \
